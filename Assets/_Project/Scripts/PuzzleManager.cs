@@ -6,7 +6,7 @@ public class PuzzleManager : MonoBehaviour
 {
     public static PuzzleManager Instance;
 
-    public int totalPieces = 16;
+    public int totalPieces = 4;
     public UnityEvent onPuzzleComplete;
 
     private HashSet<SnapPieces> placed = new HashSet<SnapPieces>();
